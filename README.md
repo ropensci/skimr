@@ -1,9 +1,6 @@
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-# skimr <a href='https://docs.ropensci.org/skimr/'>
-
-<img src='https://docs.ropensci.org/skimr/reference/figures/logo.png'
-align="right" height="139" /></a>
+# skimr <a href='https://docs.ropensci.org/skimr/'> <img src='https://docs.ropensci.org/skimr/reference/figures/logo.png' align="right" height="139" width="200"/></a>
 
 <!-- badges: start -->
 
